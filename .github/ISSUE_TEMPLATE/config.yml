@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/volghan/V-Autofill/discussions
+    about: Ask questions, share ideas, and discuss how to use V! Autofill.
+  - name: Official website and user guide
+    url: https://volghan.net/autofill/
+    about: Read the product overview, features, and installation guide.
+  - name: Security policy
+    url: https://github.com/volghan/V-Autofill/blob/main/SECURITY.md
+    about: Read how to report a security vulnerability safely.

@@ -60,3 +60,12 @@ test("rich-text bold requires an explicit toolbar action and about:blank frames 
   assert.match(options, /\[\"B\", \"ضخیم\", \"bold\"\]/);
   assert.ok(background.includes("about:(?:blank|srcdoc)"));
 });
+
+test("settings page displays the installed extension version dynamically", () => {
+  const html = fs.readFileSync(path.join(root, "options.html"), "utf8");
+  const options = fs.readFileSync(path.join(root, "options.js"), "utf8");
+  assert.match(html, /id="extension-version"/);
+  assert.match(options, /chrome\.runtime\.getManifest\(\)\.version/);
+  assert.match(options, /extension-version/);
+});
+

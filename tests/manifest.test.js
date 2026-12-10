@@ -55,8 +55,8 @@ test("rich-text bold requires an explicit toolbar action and about:blank frames 
   const options = fs.readFileSync(path.join(root, "options.js"), "utf8");
   const background = fs.readFileSync(path.join(root, "background.js"), "utf8");
   assert.match(options, /event\.preventDefault\(\);/);
-  assert.match(options, /event\.inputType === "formatBold" && !allowToolbarBold/);
-  assert.match(options, /allowToolbarBold = true/);
-  assert.match(options, /\[\"B\", \"Bold\", \"bold\"\]/);
+  assert.match(options, /event\.inputType === "formatBold" && !allowToolbarضخیم/);
+  assert.match(options, /allowToolbarضخیم = true/);
+  assert.match(options, /\[\"B\", \"ضخیم\", \"bold\"\]/);
   assert.ok(background.includes("about:(?:blank|srcdoc)"));
 });

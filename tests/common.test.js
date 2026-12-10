@@ -80,7 +80,7 @@ test("legacy Smart Blog AutoFill data preserves values, mappings, and encrypted 
 
   const data = await VAF.getData();
   assert.equal(data.version, 4);
-  assert.equal(data.labels.find(label => label.id === "username").name, "Username");
+  assert.equal(data.labels.find(label => label.id === "username").name, "نام کاربری");
   assert.equal(data.labels.find(label => label.id === "username").value, "writer01");
   assert.equal(data.labels.find(label => label.id === "password").type, "password");
   assert.deepEqual(data.labels.find(label => label.id === "password").encryptedValue, legacyPassword);

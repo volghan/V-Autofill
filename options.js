@@ -1,3 +1,10 @@
+const versionElement = document.getElementById("extension-version");
+if (versionElement) {
+  const installedVersion = chrome.runtime.getManifest().version;
+  const persianVersion = installedVersion.replace(/\d/g, digit => "۰۱۲۳۴۵۶۷۸۹"[Number(digit)]);
+  versionElement.textContent = `نسخه ${persianVersion}`;
+}
+
 const labelsList = document.getElementById("labels-list");
 const mappingsList = document.getElementById("mappings-list");
 const saveButtons = [...document.querySelectorAll("[data-save-all]")];

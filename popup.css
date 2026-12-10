@@ -18,3 +18,61 @@ footer { text-align: center; color: #96a0b1; font-size: 9px; padding-top: 13px; 
 
 .shortcut-info { direction: rtl; text-align: center; color: #7a879c; font-size: 10px; padding: 0 4px 2px; }
 .shortcut-info strong { color: #38393A; font-weight: 700; }
+
+
+/* Persian typography: local Vazirmatn font and readable control sizing. */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("fonts/Vazirmatn-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body,
+button,
+input,
+select,
+textarea {
+  font-family: "Vazirmatn", Tahoma, "Segoe UI", Arial, sans-serif;
+  font-synthesis: weight;
+}
+body {
+  width: 360px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+.popup { padding: 16px; }
+header { gap: 11px; padding-bottom: 16px; }
+header strong { font-size: 15px; line-height: 1.7; }
+header small { font-size: 12px; line-height: 1.7; }
+.fill-button {
+  padding: 13px 12px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.fill-button span:first-child { font-size: 18px; }
+.result {
+  min-height: 54px;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.9;
+}
+.settings-button {
+  padding: 11px 12px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.shortcut-info {
+  font-size: 12px;
+  line-height: 1.8;
+  padding: 0 4px 3px;
+}
+footer {
+  font-size: 11px;
+  line-height: 1.8;
+  padding-top: 14px;
+}

@@ -165,3 +165,135 @@ input[type="file"] { padding: 8px; font-size: 11px; }
 /* Persian RTL interface */
 input, textarea, select, .richtext-surface { text-align: right; }
 input[dir="auto"], textarea[dir="auto"], .richtext-surface[dir="auto"] { unicode-bidi: plaintext; }
+
+
+/* Persian typography: local Vazirmatn font and comfortable reading sizes. */
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("fonts/Vazirmatn-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body,
+button,
+input,
+select,
+textarea {
+  font-family: "Vazirmatn", Tahoma, "Segoe UI", Arial, sans-serif;
+  font-synthesis: weight;
+}
+body {
+  font-size: 15px;
+  line-height: 1.9;
+}
+.brand p,
+.section-heading p,
+.hero p,
+.add-label-card p {
+  font-size: 14px;
+  line-height: 1.95;
+}
+h1 { font-size: 21px; line-height: 1.6; }
+.version,
+.count {
+  padding: 7px 13px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.eyebrow {
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: 1.8;
+}
+.hero h2 {
+  font-size: 22px;
+  line-height: 1.7;
+}
+.hero p { font-size: 14px; }
+.tab {
+  font-size: 14px;
+  line-height: 1.8;
+}
+.section-heading h2 {
+  font-size: 20px;
+  line-height: 1.7;
+}
+.section-heading h3 {
+  font-size: 17px;
+  line-height: 1.7;
+}
+.label-head strong { font-size: 15px; line-height: 1.8; }
+.label-type { font-size: 12px; line-height: 1.7; }
+.field > span {
+  font-size: 13px;
+  line-height: 1.8;
+}
+input,
+textarea,
+select {
+  font-size: 14px;
+  line-height: 1.85;
+  padding: 11px 12px;
+}
+input::placeholder,
+textarea::placeholder { font-size: 13px; }
+input[type="file"] { padding: 9px; font-size: 12px; }
+.saved-hint,
+.image-file-name {
+  font-size: 12px;
+  line-height: 1.8;
+}
+.button {
+  padding: 10px 16px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.button.small {
+  padding: 7px 11px;
+  font-size: 12px;
+}
+.rich-toolbar-button {
+  min-width: 36px;
+  min-height: 34px;
+  padding: 6px 10px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.richtext-surface {
+  font-size: 15px;
+  line-height: 1.95;
+  padding: 20px;
+}
+.richtext-surface h2 { font-size: 22px; line-height: 1.65; }
+.richtext-surface h3 { font-size: 19px; line-height: 1.7; }
+.richtext-hint {
+  font-size: 12px;
+  line-height: 1.85;
+}
+.notice {
+  font-size: 13px;
+  line-height: 1.95;
+}
+.mapping-site { font-size: 14px; line-height: 1.8; }
+.mapping-path { font-size: 12px; line-height: 1.7; }
+.mapping-field { font-size: 13px; line-height: 1.8; }
+.mapping-label { font-size: 13px; line-height: 1.8; }
+.empty-state p { font-size: 14px; line-height: 1.9; }
+.footer { font-size: 12px; line-height: 1.8; }
+.toast {
+  font-family: "Vazirmatn", Tahoma, "Segoe UI", Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.85;
+}
+@media (max-width: 760px) {
+  .hero h2 { font-size: 19px; }
+  .section-heading h2 { font-size: 19px; }
+  .field > span { font-size: 13px; }
+  .richtext-surface { font-size: 15px; }
+}

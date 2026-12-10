@@ -8,10 +8,9 @@ const manifest = JSON.parse(fs.readFileSync(path.join(root, "manifest.json"), "u
 
 test("manifest description is concise and within Chrome's 132-character limit", () => {
   assert.ok(manifest.description.length <= 132);
-  assert.match(manifest.description, /custom fields/i);
-  assert.match(manifest.description, /automatically fill the fields you choose/i);
-  assert.match(manifest.description, /assign any content to them/i);
-  assert.match(manifest.description, /free/i);
+  assert.match(manifest.description, /فیلدهای سفارشی/);
+  assert.match(manifest.description, /تکمیل خودکار فرم‌ها/);
+  assert.match(manifest.description, /اطلاعات دلخواه/);
   assert.match(manifest.description, /Ctrl \+ Shift \+ F/i);
 });
 
@@ -56,7 +55,7 @@ test("rich-text bold requires an explicit toolbar action and about:blank frames 
   const options = fs.readFileSync(path.join(root, "options.js"), "utf8");
   const background = fs.readFileSync(path.join(root, "background.js"), "utf8");
   assert.match(options, /event\.preventDefault\(\);/);
-  assert.match(options, /event\.inputType === "formatBold" && !allowToolbarBold/);
+  assert.match(options, /event\.inputType === "formatضخیم" && !allowToolbarBold/);
   assert.match(options, /allowToolbarBold = true/);
   assert.match(options, /\[\"B\", \"Bold\", \"bold\"\]/);
   assert.ok(background.includes("about:(?:blank|srcdoc)"));

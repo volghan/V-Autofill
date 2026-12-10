@@ -30,3 +30,18 @@ node --test tests/*.test.js
 ```
 
 Also load the extension from `chrome://extensions` and test on a controlled page containing password and non-password form fields.
+
+
+## Questions and community support
+
+- Use [GitHub Discussions](https://github.com/volghan/V-Autofill/discussions) for installation questions, usage questions, ideas, and general discussion.
+- Use the repository's issue forms for reproducible bugs and concrete feature requests.
+- Do not publish passwords, private form data, or sensitive security details in an issue or discussion. Follow [SECURITY.md](SECURITY.md) for vulnerability reports.
+
+## Pull request expectations
+
+- Keep each pull request focused on one change.
+- Explain the user-visible effect and any compatibility impact.
+- Include or update tests when behavior changes.
+- Run `npm run check` and `npm test` before submitting.
+- Do not include generated archives, personal data, credentials, or unrelated formatting changes.

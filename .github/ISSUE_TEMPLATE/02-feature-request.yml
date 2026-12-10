@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest a focused improvement for V! Autofill.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        پیشنهاد را تا حد امکان بر اساس مسئله‌ای که می‌خواهید حل شود توضیح دهید. برای گفت‌وگوی اولیه و ایده‌های کلی می‌توانید از GitHub Discussions استفاده کنید.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What limitation or recurring task should this feature address?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe how you expect the feature to work.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any workaround or alternative you have considered.
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add examples or screenshots, with private data removed.
+    validations:
+      required: false

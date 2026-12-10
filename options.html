@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>V! Autofill — تنظیمات</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-mark" src="icons/icon128.png" alt="" aria-hidden="true">
+        <div>
+          <h1>V! Autofill</h1>
+          <p>فیلدهای دلخواه را به‌صورت خودکار تکمیل کنید. فیلدهای سفارشی بسازید و هر محتوایی را به آن‌ها اختصاص دهید؛ کاملاً رایگان. میانبر: <bdi dir="ltr">Ctrl + Shift + F</bdi>.</p>
+        </div>
+      </div>
+      <div class="version">نسخه ۱.۳.۵</div>
+    </header>
+
+    <section class="hero card">
+      <div>
+        <span class="eyebrow">اطلاعات و داده‌های فرم</span>
+        <h2>اطلاعاتتان را یک‌بار وارد کنید و در وب‌سایت‌های مختلف دوباره به‌کار ببرید.</h2>
+        <p>اطلاعات را زیر عنوان‌های قابل استفاده مجدد ذخیره کنید. اتصال‌های وب‌سایت فقط شناسه فیلد و عنوان اختصاص‌یافته را نشان می‌دهند، نه مقدار ذخیره‌شده را.</p>
+      </div>
+      <img class="hero-icon" src="icons/icon128.png" alt="" aria-hidden="true">
+    </section>
+
+    <nav class="tabs" aria-label="بخش‌های تنظیمات">
+      <button class="tab active" data-tab="data" type="button">فیلدهای اطلاعات</button>
+      <button class="tab" data-tab="mappings" type="button">اتصال فیلدها</button>
+    </nav>
+
+    <section class="tab-panel active" id="panel-data">
+      <div class="section-heading">
+        <div>
+          <h2>فیلدهای اطلاعات ذخیره‌شده</h2>
+          <p>هنگام اجرای تکمیل خودکار، مقادیر ذخیره‌شده در فیلدهای متناظر قرار می‌گیرند. هر تعداد فیلد را ویرایش کنید و در پایان همه تغییرات را یک‌جا ذخیره کنید.</p>
+        </div>
+        <div class="section-tools"><span class="count" id="label-count">۰ فیلد</span><button class="button primary" id="save-all-btn" data-save-all="1" type="button">ذخیره همه تغییرات</button></div>
+      </div>
+      <div id="labels-list" class="labels-grid"></div>
+      <div class="save-bottom-row">
+        <button class="button primary" id="save-all-bottom-btn" data-save-all="1" type="button">ذخیره همه تغییرات</button>
+      </div>
+
+      <section class="card add-label-card">
+        <div class="section-heading compact">
+          <div>
+            <h3>افزودن فیلد سفارشی</h3>
+            <p>یک فیلد اطلاعاتی قابل استفاده مجدد بسازید که در فیلدهای پیش‌فرض وجود ندارد.</p>
+          </div>
+          <span class="plus" aria-hidden="true">+</span>
+        </div>
+        <div class="add-label-form">
+          <label class="field">
+            <span>نام فیلد</span>
+            <input id="new-label-name" type="text" dir="auto" maxlength="60" placeholder="مثلاً نشانی وب‌سایت">
+          </label>
+          <label class="field">
+            <span>نوع اطلاعات</span>
+            <select id="new-label-type">
+              <option value="text">متن کوتاه</option>
+              <option value="textarea">متن چندخطی</option>
+              <option value="richtext">متن قالب‌بندی‌شده</option>
+              <option value="email">نشانی ایمیل</option>
+              <option value="password">رمز عبور</option>
+              <option value="image">فایل تصویر</option>
+            </select>
+          </label>
+          <button class="button primary" id="add-label-btn" type="button">افزودن فیلد</button>
+        </div>
+      </section>
+    </section>
+
+    <section class="tab-panel" id="panel-mappings">
+      <div class="section-heading">
+        <div>
+          <h2>اتصال فیلدهای وب‌سایت</h2>
+          <p>روی یک فیلد در وب‌سایت راست‌کلیک کنید، گزینه «اتصال این فیلد به…» را باز کنید و سپس فیلد اطلاعات موردنظر را انتخاب کنید.</p>
+        </div>
+        <span class="count" id="mapping-count">۰ اتصال</span>
+      </div>
+      <div class="notice info-notice">
+        <strong>حریم خصوصی:</strong> این جدول هرگز نام‌های کاربری، نشانی‌های ایمیل، رمزهای عبور، متن مقاله یا مقادیر ذخیره‌شده را نمایش نمی‌دهد؛ فقط مشخصات فیلد و نام فیلد اطلاعاتی اختصاص‌یافته را نشان می‌دهد.
+      </div>
+      <div id="mappings-list" class="mapping-list"></div>
+      <div id="empty-mappings" class="empty-state hidden">
+        <div class="empty-icon" aria-hidden="true">⌁</div>
+        <strong>هنوز هیچ فیلدی متصل نشده است.</strong>
+        <p>یک وب‌سایت باز کنید، روی فیلد موردنظر راست‌کلیک کنید و آن را به یکی از فیلدهای اطلاعات خود متصل کنید.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>V! Autofill</span>
+      <span>طراحی و توسعه توسط <a href="https://volghan.net/" title="ولقان حسینی">ولقان حسینی</a></span>
+    </footer>
+  </main>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <script src="common.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

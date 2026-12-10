@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>V! Autofill</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header>
+      <img class="mark" src="icons/icon128.png" alt="" aria-hidden="true">
+      <div>
+        <strong>V! Autofill</strong>
+        <small id="site-name">در حال بررسی صفحه فعلی…</small>
+      </div>
+    </header>
+    <button class="fill-button" id="fill-current" type="button">
+      <span aria-hidden="true">✦</span>
+      <span>تکمیل خودکار این صفحه</span>
+    </button>
+    <div class="result" id="result" aria-live="polite">برای تکمیل خودکار فرم‌ها بدون باز کردن این پنجره، از میانبر زیر استفاده کنید.</div>
+    <div class="shortcut-info" id="shortcut-info">میانبر صفحه‌کلید: <bdi dir="ltr">Ctrl + Shift + F</bdi></div>
+    <button class="settings-button" id="open-settings" type="button">باز کردن تنظیمات <span aria-hidden="true">↗</span></button>
+    <footer>اطلاعات قابل استفاده مجدد شما در همین نمایه Chrome ذخیره می‌شود.</footer>
+  </main>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

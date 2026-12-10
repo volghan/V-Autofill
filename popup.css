@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; width: 340px; background: #f5f7fb; color: #172033; font-family: Tahoma, "Segoe UI", Arial, sans-serif; direction: rtl; text-align: right; }
+.popup { padding: 15px; }
+header { display: flex; align-items: center; gap: 10px; padding: 2px 2px 15px; }
+.mark { width: 42px; height: 42px; flex: 0 0 42px; display: block; object-fit: cover; border-radius: 12px; }
+header strong { display: block; font-size: 13px; }
+header small { display: block; max-width: 245px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #7a879c; font-size: 10px; margin-top: 2px; }
+button { font: inherit; cursor: pointer; }
+.fill-button { width: 100%; border: 0; background: #D21F2A; color: #fff; border-radius: 12px; padding: 12px; display: flex; gap: 8px; justify-content: center; align-items: center; font-weight: 700; font-size: 12px; }
+.fill-button:hover { background: #b81923; }
+.fill-button:disabled { opacity: .6; cursor: wait; }
+.fill-button span:first-child { font-size: 17px; }
+.result { margin: 10px 0 13px; color: #758197; background: #fff; border: 1px solid #e5eaf2; border-radius: 9px; padding: 9px 10px; font-size: 10px; line-height: 1.65; min-height: 42px; }
+.settings-button { width: 100%; display: flex; justify-content: space-between; align-items: center; margin-top: 10px; padding: 10px 11px; border: 1px solid #e5eaf2; border-radius: 10px; background: #fff; color: #47536a; font-size: 11px; font-weight: 600; }
+.settings-button span { color: #D21F2A; font-size: 15px; }
+footer { text-align: center; color: #96a0b1; font-size: 9px; padding-top: 13px; }
+
+
+.shortcut-info { direction: rtl; text-align: center; color: #7a879c; font-size: 10px; padding: 0 4px 2px; }
+.shortcut-info strong { color: #38393A; font-weight: 700; }

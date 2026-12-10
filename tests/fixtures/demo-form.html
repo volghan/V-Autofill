@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>V! Autofill — Demo Form</title>
+  <style>
+    body { max-width: 780px; margin: 40px auto; padding: 0 20px; color: #182238; font: 15px/1.6 system-ui, sans-serif; }
+    form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    label { display: grid; gap: 6px; font-weight: 650; }
+    input, textarea, select, [contenteditable] { width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #cbd4e2; border-radius: 8px; font: inherit; }
+    textarea, [contenteditable] { min-height: 130px; }
+    .wide { grid-column: 1 / -1; }
+    [contenteditable] { background: white; }
+    .hint { color: #69778d; font-size: 13px; }
+    @media (max-width: 640px) { form { grid-template-columns: 1fr; } .wide { grid-column: auto; } }
+  </style>
+</head>
+<body>
+  <h1>V! Autofill Demo Form</h1>
+  <p class="hint">Use this page to test automatic field detection, manual field mapping, rich-text insertion, and image upload. The form does not submit anywhere.</p>
+
+  <form id="demo-post-form" action="#" method="post" onsubmit="return false">
+    <label>Username
+      <input id="username" name="user_login" autocomplete="username" placeholder="Username">
+    </label>
+    <label>Email address
+      <input id="email" name="user_email" type="email" autocomplete="email" placeholder="Email address">
+    </label>
+    <label>Password
+      <input id="password" name="user_pass" type="password" autocomplete="new-password" placeholder="Password">
+    </label>
+    <label>Article title
+      <input id="post-title" name="post_title" placeholder="Article title">
+    </label>
+    <label>Keywords
+      <input id="tags" name="tags" placeholder="Keywords">
+    </label>
+    <label class="wide">Article content (textarea)
+      <textarea id="content" name="content" placeholder="Article content"></textarea>
+    </label>
+    <label class="wide">Article content (contenteditable)
+      <div id="rich-content" name="article_content" contenteditable="true" role="textbox" aria-label="Article body editor"></div>
+    </label>
+    <label class="wide">Article image
+      <input id="featured-image" name="featured_image" type="file" accept="image/*">
+    </label>
+  </form>
+</body>
+</html>

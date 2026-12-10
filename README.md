@@ -8,8 +8,6 @@
 برای مشاهده معرفی افزونه، تصاویر محیط کاربری، امکانات و راهنمای نصب، به وب‌سایت رسمی V! Autofill مراجعه کنید:
 
 - **وب‌سایت افزونه:** [https://volghan.net/autofill/](https://volghan.net/autofill/)
-- **مخزن سورس وب‌سایت:** [volghan/autofill-site](https://github.com/volghan/autofill-site)
-- **مخزن سورس افزونه Chrome:** [volghan/V-Autofill](https://github.com/volghan/V-Autofill)
 
 مخزن فعلی شامل کد و فایل‌های خود افزونه Chrome است؛ مخزن `autofill-site` کد منبع وب‌سایت معرفی و مستندات آنلاین افزونه را نگهداری می‌کند.
 
